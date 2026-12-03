@@ -1,4 +1,4 @@
-// Refresh free diet copy from /dtt-api/diet so a just-saved founder note appears immediately.
+// Refresh free diet copy from /k8q27f3c9a2e6b/dtt-api/diet so a just-saved founder note appears immediately.
 (function () {
   "use strict";
 

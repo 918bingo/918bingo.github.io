@@ -284,7 +284,7 @@
       var yang = DttLiuyao.isYangValue(v);
       row.classList.add(yang ? 'is-yang' : 'is-yin');
       if (DttLiuyao.isMovingValue(v)) row.classList.add('is-moving');
-      if (nameEl) nameEl.textContent = v + (DttLiuyao.isMovingValue(v) ? (lang === 'en' ? ' moving' : ' 動') : '');
+      if (nameEl) nameEl.textContent = '';
     }
   }
 

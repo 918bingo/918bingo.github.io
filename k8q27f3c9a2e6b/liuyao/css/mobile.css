@@ -483,19 +483,19 @@ html[lang="en"] .cast-progress {
 }
 .ritual-yao-row {
   display: grid;
-  grid-template-columns: 3.6em 1fr 4.6em;
+  grid-template-columns: 3.6em 1fr;
   gap: 8px;
   align-items: center;
   min-height: 14px;
 }
-.yao-idx, .yao-name {
+.yao-idx {
   font-size: 11px;
   letter-spacing: 0.08em;
   color: var(--muted);
   white-space: nowrap;
+  text-align: right;
 }
-.yao-idx { text-align: right; }
-.yao-name { text-align: left; }
+.yao-name { display: none; }
 .yao-mark {
   display: block;
   height: 8px;
@@ -514,16 +514,10 @@ html[lang="en"] .cast-progress {
   background: linear-gradient(to right, var(--yao) 0 42%, transparent 42% 58%, var(--yao) 58% 100%);
   animation: line-draw 0.25s ease forwards;
 }
+/* t300: no hollow circle beside moving lines. */
 .ritual-yao-row.is-moving .yao-mark::after {
-  content: "";
-  position: absolute;
-  right: -10px;
-  top: 50%;
-  width: 6px;
-  height: 6px;
-  border: 1px solid var(--yao);
-  border-radius: 50%;
-  transform: translateY(-50%);
+  content: none;
+  display: none;
 }
 @keyframes line-draw {
   from { transform: scaleX(0); opacity: 0.4; }
